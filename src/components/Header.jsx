@@ -59,7 +59,7 @@ const Header = () => {
       <div className='hidden md:flex p-4'>
         <Link to={'/'} className='flex items-center gap-8'>
           <img src={Logo} className='w-8 object-cover' alt="logo" />
-          <p className='text-headingColor text-xl font-bold'>City</p>
+          <p className='text-headingColor text-xl font-bold'>Bhojan</p>
         </Link>
 
         <div className=' w-full flex items-center justify-center gap-8'>
